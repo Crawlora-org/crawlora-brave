@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-brave"
   spec.version = Crawlora::Brave::VERSION
   spec.summary = "Brave Search API client for Crawlora (5 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Brave Search API. Covers web, news, image, and video search plus query suggestions across 5 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Brave Search API. Access web, news, image, and video search plus query suggestions. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
